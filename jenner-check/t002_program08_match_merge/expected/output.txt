@@ -1,0 +1,21 @@
+
+  Obs   id    name     dept
+-----  ---  ------  -------
+    1  101  Anders  Sales
+    2  102  Berit   Finance
+    3  103  Carl    Sales
+    4  104  Dina    IT
+    5  105  Erik    Finance
+
+  Obs   id    name   dept  exbonus  exrating
+-----  ---  ------  -----  -------  --------
+    1  101  Anders  Sales      500         4
+    2  103  Carl    Sales      750         5
+
+  Obs   id   name     dept
+-----  ---  -----  -------
+    1  102  Berit  Finance
+    2  104  Dina   IT
+    3  105  Erik   Finance
+    4  106
+

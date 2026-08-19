@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T10:45:00Z",
+  "_captured_run_id": "r_d1eca69600c14dc1bec17b8a78c0e242",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sortedA (5 rows, 3 columns).",
+    "NOTE: Wrote sortedB (3 rows, 3 columns).",
+    "NOTE: Wrote match08 (2 rows, 5 columns).",
+    "NOTE: Wrote nomatch08 (4 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

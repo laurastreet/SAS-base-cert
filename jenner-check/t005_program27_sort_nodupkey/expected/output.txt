@@ -1,0 +1,35 @@
+
+  Obs  country  state  Postal_Code  employee_ID
+-----  -------  -----  -----------  -----------
+    1  US       CA           90001          501
+    2  US       NY           10001          502
+    3  US       TX           73301          503
+    4  CA       ON           90210          504
+    5  US       CA           90001          505
+    6  US       WA           98101          506
+    7  MX       DF           10001          507
+    8  US       TX           75001          508
+
+  Obs  country  state  Postal_Code  employee_ID
+-----  -------  -----  -----------  -----------
+    1  US       CA           90001          501
+    2  US       CA           90001          505
+    3  US       NY           10001          502
+    4  US       TX           75001          508
+    5  US       TX           73301          503
+    6  US       WA           98101          506
+
+  Obs  country  state  Postal_Code  employee_ID
+-----  -------  -----  -----------  -----------
+    1  US       WA           98101          506
+    2  CA       ON           90210          504
+    3  US       CA           90001          501
+    4  US       TX           75001          508
+    5  US       TX           73301          503
+    6  US       NY           10001          502
+
+  Obs  country  state  Postal_Code  employee_ID
+-----  -------  -----  -----------  -----------
+    1  US       CA           90001          505
+    2  MX       DF           10001          507
+

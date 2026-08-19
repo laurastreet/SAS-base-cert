@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T10:55:00Z",
+  "_captured_run_id": "r_ed60e2110e38449089563b754c62f749",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cert_input13 (5 rows, 2 columns).",
+    "NOTE: Wrote results_output13 (5 rows, 4 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

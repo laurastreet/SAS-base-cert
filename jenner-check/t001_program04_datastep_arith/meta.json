@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_program04_datastep_arith",
+  "source_file": "program04.sas",
+  "source_blob_sha": "f3a272093d9bec8d2dfd37931273e968716d866d",
+  "source_commit": "230223786e782035f4d48012f6c472f7dcc1d0d6",
+  "notes": "DATA step arithmetic: VAR3=round(VAR1)*round(VAR2), VAR20=sum(of VAR12-VAR19). cert.input04 (an external SAS Base Certification study libname, not shipped in the repo) was replaced with an inline DATALINES seed matching the VAR1/VAR2/VAR12-VAR19 column shape the script reads; libname references were dropped in favor of plain WORK dataset names since the original libnames pointed outside the repo. PROC PRINT appended at the end to surface the computed columns for the captured snapshot."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_program36_class_recode",
+  "source_file": "program36.sas",
+  "source_blob_sha": "2b3bf0dd3f2376878825c8cd89806ef63457fcb9",
+  "source_commit": "230223786e782035f4d48012f6c472f7dcc1d0d6",
+  "notes": "upcase(group) + subsetting IF, PROC MEANS MEDIAN with CLASS, then a nested IF/THEN-DO outlier recode (kilograms<=40 or >=200 pinned to 79/89 by group) and a second CLASS-based PROC MEANS. cert.input36 (an external SAS Base Certification study libname, not shipped in the repo) was replaced with an inline DATALINES seed: group values in mixed case including one outside A/B (so upcase()+the subsetting IF actually drops a row) and Kilograms values below 40 and above 200 (so the outlier recode DO block has something real to fire on). PROC PRINT retained from the original script; both PROC MEANS steps unchanged."
+}

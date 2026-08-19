@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cert_input44
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote cert_input44 (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cert_input44
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables
+NOTE: DATA out
+
+
+NOTE: Read 8 rows from cert_input44.
+NOTE: Wrote out (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=out
+
+NOTE: PROC CONTENTS completed: 8 observations, 2 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

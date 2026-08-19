@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cert_input27
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote cert_input27 (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cert_input27
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables
+NOTE: PROC SORT data=cert_input27
+
+NOTE: Read 8 rows from cert_input27.
+NOTE: Wrote output27a (6 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=cert_input27
+
+NOTE: 2 duplicate observations were output to DUPOUT dataset.
+NOTE: 2 duplicate observations were deleted.
+NOTE: Read 8 rows from cert_input27.
+NOTE: Wrote output27b (6 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=output27a
+
+NOTE: PROC PRINT completed: 6 observations printed, 4 variables
+NOTE: PROC PRINT data=output27b
+
+NOTE: PROC PRINT completed: 6 observations printed, 4 variables
+NOTE: PROC PRINT data=dupes
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables

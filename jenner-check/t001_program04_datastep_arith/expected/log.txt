@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cert_input04
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote cert_input04 (5 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA results_output04
+
+
+NOTE: Read 5 rows from cert_input04.
+NOTE: Wrote results_output04 (5 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=results_output04
+
+NOTE: PROC PRINT completed: 5 observations printed, 12 variables
