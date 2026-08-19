@@ -1,0 +1,33 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cert_input36
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote cert_input36 (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cert_input36
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: DATA cleandata36
+
+
+NOTE: Read 10 rows from cert_input36.
+NOTE: Wrote cleandata36 (9 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA output36
+
+
+NOTE: Read 9 rows from cleandata36.
+NOTE: Wrote output36 (9 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

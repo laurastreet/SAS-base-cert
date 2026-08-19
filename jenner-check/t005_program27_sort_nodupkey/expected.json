@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T11:00:00Z",
+  "_captured_run_id": "r_58819f41eedc438ba1f15698e7c36dd8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote output27a (6 rows, 4 columns).",
+    "NOTE: 2 duplicate observations were output to DUPOUT dataset.",
+    "NOTE: Wrote output27b (6 rows, 4 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

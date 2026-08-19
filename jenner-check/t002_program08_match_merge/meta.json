@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_program08_match_merge",
+  "source_file": "program08.sas",
+  "source_blob_sha": "33a2ffa85d1d7fc33d5906f36351140e581f95e3",
+  "source_commit": "230223786e782035f4d48012f6c472f7dcc1d0d6",
+  "notes": "PROC SORT + BY-group match-merge with the drop=ex: prefix-drop clause splitting into match/nomatch outputs. cert.input08a and cert.input08b (external SAS Base Certification study libnames, not shipped in the repo) were replaced with inline DATALINES seeds: input08a carries id/name/dept, input08b carries id plus two ex-prefixed columns (exbonus/exrating) so drop=ex: has something real to drop. IDs partially overlap so both the in-both (match08) and in-either (nomatch08) branches of the MERGE are exercised. PROC PRINT added on match08/nomatch08 to surface the split for the captured snapshot."
+}

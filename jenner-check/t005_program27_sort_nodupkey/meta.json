@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_program27_sort_nodupkey",
+  "source_file": "program27.sas",
+  "source_blob_sha": "e20efaf2765af0e1882af07e614ae22b1b119ac8",
+  "source_commit": "230223786e782035f4d48012f6c472f7dcc1d0d6",
+  "notes": "Two PROC SORT variants: (1) BY state descending Postal_Code employee_ID with a WHERE=(upcase(country)='US') subsetting output dataset option, (2) BY descending Postal_Code with NODUPKEY/DUPOUT=. cert.input27 (an external SAS Base Certification study libname, not shipped in the repo) was replaced with an inline DATALINES seed mixing US and non-US country rows (so the WHERE filter has something to exclude) and a repeated Postal_Code (so NODUPKEY actually routes a row to dupes). PROC PRINT added on both sort outputs and the dupes dataset to surface the split for the captured snapshot."
+}

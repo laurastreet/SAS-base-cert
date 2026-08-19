@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_program12_do_while",
+  "source_file": "program12.sas",
+  "source_blob_sha": "f57e27e6fba40c1284b4fd496e8babb55886748c",
+  "source_commit": "230223786e782035f4d48012f6c472f7dcc1d0d6",
+  "notes": "DO WHILE loop compounding salary at 5.65% per iteration until it exceeds 500000, OUTPUTting one row per iteration (sum-statement style accumulation via salary+(...) and year+1). cert.input12 (an external SAS Base Certification study libname, not shipped in the repo) was replaced with an inline DATALINES seed of three starting salaries (200000/350000/480000) chosen so the loop runs a handful of iterations per id rather than 1 or 200+, giving the multi-output OUTPUT-in-a-loop behavior something real to exercise. PROC PRINT appended to surface the expanded rows for the captured snapshot."
+}

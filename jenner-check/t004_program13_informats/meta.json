@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_program13_informats",
+  "source_file": "program13.sas",
+  "source_blob_sha": "c11f449a387606b0694dce6f3dfdef9e0cc81c78",
+  "source_commit": "230223786e782035f4d48012f6c472f7dcc1d0d6",
+  "notes": "PUT(date1,date9.) and INPUT(Charnum,dollar10.) informat/format round-trip, followed by PROC MEANS over the numeric results. cert.input13 (an external SAS Base Certification study libname, not shipped in the repo) was replaced with an inline DATALINES seed: date1 as raw SAS date serials (formatted date9. for display, matching what the script's PUT call expects) and Charnum as dollar-formatted currency strings (e.g. $1,234.50) for the INPUT(...,dollar10.) conversion. PROC PRINT retained from the original script; PROC MEANS output unchanged."
+}

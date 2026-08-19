@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_program44_freq_recode",
+  "source_file": "program44.sas",
+  "source_blob_sha": "78142b17ae0eed188e7ad0790a81ffb1ebb39f9a",
+  "source_commit": "230223786e782035f4d48012f6c472f7dcc1d0d6",
+  "notes": "DROP statement + three-way ELSE IF recode into chol_status band (Safe/High-Borderline/High) guarded by a missing-value check, followed by PROC CONTENTS and PROC FREQ. cert.input44 (an external SAS Base Certification study libname, not shipped in the repo) was replaced with an inline DATALINES seed of synthetic (non-patient, invented) cholesterol readings spanning all three bands plus one missing value, so the 'cholesterol ne .' guard and every branch of the recode actually fire, and dummy bp_status/weight_status/smoking_status columns so the DROP statement has real columns to remove. PROC PRINT retained from the original script; PROC CONTENTS/PROC FREQ unchanged."
+}
